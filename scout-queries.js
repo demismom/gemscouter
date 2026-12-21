@@ -38,7 +38,7 @@ module.exports = [
     requireOneOf: [],
     exclude: ['lot','wholesale','broken','parts','replica'],
     priceMin: 10,
-    priceMax: 500,
+    priceMax: 10000,
     limit: 120,
   },
 
@@ -55,7 +55,7 @@ module.exports = [
     requireOneOf: [],
     exclude: ['lot','wholesale','replica','broken','parts'],
     priceMin: 10,
-    priceMax: 500,
+    priceMax: 10000,
     limit: 150,
   },
 
@@ -72,7 +72,7 @@ module.exports = [
     requireOneOf: [],
     exclude: ['lot','wholesale','replica','broken','parts','smartwatch','digital','fitbit','apple'],
     priceMin: 15,
-    priceMax: 500,
+    priceMax: 10000,
     limit: 120,
   },
 
